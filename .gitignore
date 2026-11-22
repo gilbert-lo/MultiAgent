@@ -1,0 +1,5 @@
+bin/
+obj/
+.vs/
+.env
+report_*.md
